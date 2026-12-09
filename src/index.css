@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #244B38;
+  --color-forest-dark: #193628;
+  --color-cream: #F7F3E9;
+  --color-cream-deep: #EFE9DA;
+  --color-orange: #E99A45;
+  --color-charcoal: #343A34;
+  --color-sage: #DCE8DC;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F7F3E9;
+    color: #343A34;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #E99A45;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+.hero-atmosphere {
+  background-color: #193628;
+  background-image:
+    radial-gradient(65% 75% at 80% 20%, rgba(233, 154, 69, 0.14) 0%, rgba(233, 154, 69, 0) 65%),
+    radial-gradient(60% 70% at 15% 85%, rgba(220, 232, 220, 0.10) 0%, rgba(220, 232, 220, 0) 70%),
+    linear-gradient(155deg, #152D21 0%, #244B38 55%, #193628 100%);
+}
+
+.hero-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(247, 243, 233, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(247, 243, 233, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

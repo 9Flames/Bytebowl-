@@ -1,0 +1,8 @@
+{
+  "name": "ByteBowl",
+  "description": "Discover what you can cook with ingredients already in your kitchen. Nigerian-first recipe discovery, pantry matching, and community cooking by Nexora Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
